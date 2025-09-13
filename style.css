@@ -1,0 +1,106 @@
+**{
+    margin: 0;
+}
+
+body{
+    background-color: #D5D5D5;
+}
+
+.cabecalho{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 4em;
+    padding-right: 4em;
+    background-color: black;
+    color: white;
+    align-items: center;
+}
+.cabecalho a{
+    color: white;
+    font-size: 25px;
+    text-decoration: none;
+}
+
+
+main h1{
+    display: flex;
+    padding-top: 1em;
+    justify-content: center;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 4em;
+    padding-right: 4em;
+    padding-top: 3em;
+    padding-bottom: 7em;
+   
+}
+.container img{
+    height: 250px;
+    width: 230px;
+}
+
+.sessao1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    font-size: 20px;
+}
+
+.sessao1 button{
+    display: flex;
+    font-size: 25px;
+    width: 150px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background-color: black;
+}
+
+
+footer{
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    color: white;
+}
+
+.pag2{
+    padding-top: 1em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    font-size: 20px;
+    padding-bottom: 7em;
+}
+
+.pag2 img {
+    border-radius: 25%;
+    width: 100%;
+}
+
+.texto{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.texto a, button{
+    font-size: 25px;
+    text-decoration: none;
+    width: 150px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background-color: black;
+}
+
